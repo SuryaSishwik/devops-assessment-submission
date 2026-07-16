@@ -1,0 +1,4 @@
+- Verified that the repository SuryaSishwik/devops-test was already deleted (returned 404).
+- Navigated to https://github.com/new.
+- Created a new public repository named 'devops-test' without any README/gitignore/license initialization.
+- Final Repository URL: https://github.com/SuryaSishwik/devops-test

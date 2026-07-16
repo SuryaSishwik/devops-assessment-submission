@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+*.log
+task.md
+implementation_plan.md
+walkthrough.md
+create_repo_details*.png
+github_oauth_page*.png
